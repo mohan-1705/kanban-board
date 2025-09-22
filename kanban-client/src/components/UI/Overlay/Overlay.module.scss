@@ -1,0 +1,6 @@
+.overlay {
+  position: fixed;
+  inset: 0px;
+  z-index: 400;
+  background-color: var(--color-overlay-bg);
+}

@@ -1,0 +1,42 @@
+{
+  "name": "kanbanboard",
+  "version": "1.0.0",
+  "description": "A Project Management Software",
+  "main": "index.js",
+  "workspaces": [
+    "kanban-client",
+    "kanban-server"
+  ],
+  "scripts": {
+    "client:dev": "npm run start --workspace=kanban-client",
+    "server:dev": "npm run dev --workspace=kanban-server",
+    "build:client": "npm run build --workspace=kanban-client",
+    "build:server": "npm run build --workspace=kanban-server",
+    "start": "concurrently 'npm:server:dev' 'npm:client:dev'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gargi91/kanban-board.git"
+  },
+  "keywords": [
+    "linear",
+    "project",
+    "management",
+    "software",
+    "tasks",
+    "track"
+  ],
+  "author": "Gargi Chaurasia",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gargi91/kanban-board/issues"
+  },
+  "homepage": "https://github.com/gargi91/kanban-board#readme",
+  "dependencies": {
+    "concurrently": "^7.6.0",
+    "prettier": "^2.8.1",
+    "reselect": "^4.1.7",
+    "wait-on": "^7.0.1"
+  }
+}
